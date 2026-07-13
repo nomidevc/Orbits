@@ -310,6 +310,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Obstacle_2
       objectReference: {fileID: 0}
+    - target: {fileID: 7917326738980030377, guid: 399e6b7ff92881d40a1befcbe8a75d38, type: 3}
+      propertyPath: _rotateSpeed
+      value: 120
+      objectReference: {fileID: 0}
+    - target: {fileID: 7917326738980030377, guid: 399e6b7ff92881d40a1befcbe8a75d38, type: 3}
+      propertyPath: _rotateTransform
+      value: 
+      objectReference: {fileID: 1943972318}
+    - target: {fileID: 7917326738980030377, guid: 399e6b7ff92881d40a1befcbe8a75d38, type: 3}
+      propertyPath: _rotateTransformPoint
+      value: 
+      objectReference: {fileID: 1943972318}
     - target: {fileID: 8596617556337648415, guid: 399e6b7ff92881d40a1befcbe8a75d38, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.47
@@ -5815,6 +5827,52 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1 &928910757
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 928910759}
+  - component: {fileID: 928910758}
+  m_Layer: 0
+  m_Name: GameplayManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &928910758
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 928910757}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b406a857f9568114f8339b1c15558401, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _currentScoreText: {fileID: 276446772}
+  _scorePointObj: {fileID: 1474003166182884167, guid: c27ce2642722a504391afca4d976ced7, type: 3}
+--- !u!4 &928910759
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 928910757}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &1295941388 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8596617556337648415, guid: 399e6b7ff92881d40a1befcbe8a75d38, type: 3}
@@ -6040,6 +6098,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Obstacle_1
       objectReference: {fileID: 0}
+    - target: {fileID: 7917326738980030377, guid: 399e6b7ff92881d40a1befcbe8a75d38, type: 3}
+      propertyPath: _rotateSpeed
+      value: 80
+      objectReference: {fileID: 0}
+    - target: {fileID: 7917326738980030377, guid: 399e6b7ff92881d40a1befcbe8a75d38, type: 3}
+      propertyPath: _rotateTransform
+      value: 
+      objectReference: {fileID: 1943972318}
+    - target: {fileID: 7917326738980030377, guid: 399e6b7ff92881d40a1befcbe8a75d38, type: 3}
+      propertyPath: _rotateTransformPoint
+      value: 
+      objectReference: {fileID: 1943972318}
     - target: {fileID: 8596617556337648415, guid: 399e6b7ff92881d40a1befcbe8a75d38, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.97
@@ -6322,6 +6392,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Obstacle_0
       objectReference: {fileID: 0}
+    - target: {fileID: 7917326738980030377, guid: 399e6b7ff92881d40a1befcbe8a75d38, type: 3}
+      propertyPath: _rotateSpeed
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 7917326738980030377, guid: 399e6b7ff92881d40a1befcbe8a75d38, type: 3}
+      propertyPath: _rotateTransform
+      value: 
+      objectReference: {fileID: 1943972318}
+    - target: {fileID: 7917326738980030377, guid: 399e6b7ff92881d40a1befcbe8a75d38, type: 3}
+      propertyPath: _rotateTransformPoint
+      value: 
+      objectReference: {fileID: 1943972318}
     - target: {fileID: 8596617556337648415, guid: 399e6b7ff92881d40a1befcbe8a75d38, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.47
@@ -6377,3 +6459,4 @@ SceneRoots:
   - {fileID: 445828677}
   - {fileID: 1480128090}
   - {fileID: 1943972318}
+  - {fileID: 928910759}

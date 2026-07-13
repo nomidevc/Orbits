@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4579846384576858656}
   - component: {fileID: 4610104778421282461}
+  - component: {fileID: 1911373221827877212}
   m_Layer: 0
   m_Name: ScorePoint
   m_TagString: Untagged
@@ -68,6 +69,23 @@ CircleCollider2D:
   m_Offset: {x: 0, y: 0}
   serializedVersion: 2
   m_Radius: 0.1
+--- !u!114 &1911373221827877212
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1474003166182884167}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9476db658f2944b47b9ba43c25ee2918, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _centerRotationTransform: {fileID: 4579846384576858656}
+  _xSpawnPostionList:
+  - 0.47
+  - 0.97
+  - 1.47
 --- !u!1 &1727105951722090466
 GameObject:
   m_ObjectHideFlags: 0

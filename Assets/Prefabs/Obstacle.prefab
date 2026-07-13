@@ -94,6 +94,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8596617556337648415}
   - component: {fileID: 4326277236463197923}
+  - component: {fileID: 7917326738980030377}
   m_Layer: 0
   m_Name: Obstacle
   m_TagString: Untagged
@@ -152,6 +153,20 @@ CircleCollider2D:
   m_Offset: {x: 0, y: 0}
   serializedVersion: 2
   m_Radius: 0.17
+--- !u!114 &7917326738980030377
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1836131632979714386}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a81ea03fac88b840b9b726d59569ac7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _rotateSpeed: 1
+  _rotateTransform: {fileID: 8596617556337648415}
 --- !u!1 &2531071752330415838
 GameObject:
   m_ObjectHideFlags: 0

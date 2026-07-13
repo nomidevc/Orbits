@@ -4,15 +4,11 @@ using UnityEngine;
 
 public class Obstacles : MonoBehaviour
 {
-    // Start is called before the first frame update
-    void Start()
-    {
-        
-    }
+    [SerializeField] private float _rotateSpeed;
+    [SerializeField] private Transform _rotateTransformPoint;
 
-    // Update is called once per frame
-    void Update()
+    private void FixedUpdate()
     {
-        
+        transform.RotateAround(_rotateTransformPoint.position, Vector3.forward, _rotateSpeed * Time.fixedDeltaTime);
     }
 }

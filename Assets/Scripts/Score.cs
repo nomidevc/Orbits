@@ -4,15 +4,22 @@ using UnityEngine;
 
 public class Score : MonoBehaviour
 {
-    // Start is called before the first frame update
-    void Start()
+    [SerializeField] Transform _centerRotationTransform;
+    [SerializeField] List<float> _xSpawnPostionList;
+
+    private void Awake()
     {
-        
+        SetRandomPositonAndRotation();
     }
 
-    // Update is called once per frame
-    void Update()
+    private void SetRandomPositonAndRotation()
     {
-        
+        transform.localPosition = Vector3.right * _xSpawnPostionList[Random.Range(0, _xSpawnPostionList.Count)];
+        _centerRotationTransform.rotation = Quaternion.Euler(0, 0, Random.Range(0, 37) * 10f);
+    }
+
+    public void ScorePointEarned()
+    {
+        Destroy(_centerRotationTransform.gameObject);
     }
 }
