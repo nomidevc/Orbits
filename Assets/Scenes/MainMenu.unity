@@ -413,7 +413,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 714769812}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1636583098}
+        m_TargetAssemblyTypeName: MainMenuManager, Assembly-CSharp
+        m_MethodName: ClickPlayBtn
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &714769812
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1110,8 +1122,8 @@ Canvas:
   m_GameObject: {fileID: 1544537055}
   m_Enabled: 1
   serializedVersion: 3
-  m_RenderMode: 0
-  m_Camera: {fileID: 0}
+  m_RenderMode: 1
+  m_Camera: {fileID: 1872034412}
   m_PlaneDistance: 100
   m_PixelPerfect: 0
   m_ReceivesEvents: 1
@@ -1176,6 +1188,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ed6d6f7745d408d48bef607e6f4c7ea5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  _lastestScoreText: {fileID: 1705666939}
+  _highestScoreText: {fileID: 991487885}
+  _startGameBtn: {fileID: 714769811}
+  _playBtnClickSound: {fileID: 8300000, guid: bd28ae12b6ede1c44b2d57c7a55e794c, type: 3}
 --- !u!4 &1636583099
 Transform:
   m_ObjectHideFlags: 0
