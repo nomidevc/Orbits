@@ -4,15 +4,23 @@ using UnityEngine;
 
 public class SoundManager : MonoBehaviour
 {
-    // Start is called before the first frame update
-    void Start()
+    public static SoundManager Instance;
+
+    [SerializeField] private AudioSource _audioSource; 
+
+    private void Awake()
     {
-        
+        if (Instance == null)
+        {
+            Instance = this;
+            DontDestroyOnLoad(gameObject);
+            return;
+        }
+        else Destroy(gameObject);
     }
 
-    // Update is called once per frame
-    void Update()
+    public void PlaySound(AudioClip soundToPlay)
     {
-        
+        _audioSource.PlayOneShot(soundToPlay);
     }
 }
