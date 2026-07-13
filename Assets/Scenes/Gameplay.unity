@@ -321,7 +321,7 @@ PrefabInstance:
     - target: {fileID: 7917326738980030377, guid: 399e6b7ff92881d40a1befcbe8a75d38, type: 3}
       propertyPath: _rotateTransformPoint
       value: 
-      objectReference: {fileID: 1943972318}
+      objectReference: {fileID: 1276140462}
     - target: {fileID: 8596617556337648415, guid: 399e6b7ff92881d40a1befcbe8a75d38, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.47
@@ -5873,6 +5873,37 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1276140461
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1276140462}
+  m_Layer: 0
+  m_Name: RotationPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1276140462
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1276140461}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &1295941388 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8596617556337648415, guid: 399e6b7ff92881d40a1befcbe8a75d38, type: 3}
@@ -5939,7 +5970,7 @@ Transform:
   m_GameObject: {fileID: 1480128089}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.453, y: 0, z: 0}
+  m_LocalPosition: {x: 0.47, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -5958,6 +5989,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e272ebff88261d4cbfd7de40bc57808, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  _playerRotationRadius:
+  - 0.47
+  - 0.97
+  - 1.47
+  _playerRotationPoint: {fileID: 1276140462}
+  _playerRotationSpeed: 70
+  _changeRadiusSpeed: 20
 --- !u!50 &1480128092
 Rigidbody2D:
   serializedVersion: 4
@@ -6109,7 +6147,7 @@ PrefabInstance:
     - target: {fileID: 7917326738980030377, guid: 399e6b7ff92881d40a1befcbe8a75d38, type: 3}
       propertyPath: _rotateTransformPoint
       value: 
-      objectReference: {fileID: 1943972318}
+      objectReference: {fileID: 1276140462}
     - target: {fileID: 8596617556337648415, guid: 399e6b7ff92881d40a1befcbe8a75d38, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.97
@@ -6403,7 +6441,7 @@ PrefabInstance:
     - target: {fileID: 7917326738980030377, guid: 399e6b7ff92881d40a1befcbe8a75d38, type: 3}
       propertyPath: _rotateTransformPoint
       value: 
-      objectReference: {fileID: 1943972318}
+      objectReference: {fileID: 1276140462}
     - target: {fileID: 8596617556337648415, guid: 399e6b7ff92881d40a1befcbe8a75d38, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.47
@@ -6457,6 +6495,7 @@ SceneRoots:
   - {fileID: 2140204532}
   - {fileID: 532296332}
   - {fileID: 445828677}
+  - {fileID: 1276140462}
   - {fileID: 1480128090}
   - {fileID: 1943972318}
   - {fileID: 928910759}
