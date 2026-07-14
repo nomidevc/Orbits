@@ -899,6 +899,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _audioSource: {fileID: 1425083612}
+  _earnPointSound: {fileID: 8300000, guid: dbc11b9d715ffa44f80ebf23c3020d8c, type: 3}
+  _explosionSound: {fileID: 8300000, guid: e8ebf302250c7bb4699c3cb668d2cfbf, type: 3}
+  _changeOrbitSound: {fileID: 8300000, guid: 6086bad23b782c54087ecf3d98cc2d7e, type: 3}
 --- !u!4 &1425083611
 Transform:
   m_ObjectHideFlags: 0
@@ -924,15 +927,15 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 0}
+  m_audioClip: {fileID: 8300000, guid: ad60649899c0b4247b9f0297c1674af0, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.28
   m_Pitch: 1
-  Loop: 0
+  Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
-  Priority: 128
+  Priority: 87
   DopplerLevel: 1
   MinDistance: 1
   MaxDistance: 500

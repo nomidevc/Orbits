@@ -7,6 +7,7 @@ public class Player : MonoBehaviour
 {
     public static event Action OnPlayerColliWithScorePoint;
     public static event Action<Vector3> OnPlayerColliWithObstacle;
+    public static event Action OnPlayerChangeOrbit;
 
     [SerializeField] private List<float> _playerRotationRadius;
     [SerializeField] private Transform _playerRotationPoint;
@@ -34,6 +35,7 @@ public class Player : MonoBehaviour
             {
                 m_startPlaying = true;
                 m_currentPlayerRadiusIndex = 0;
+                OnPlayerChangeOrbit?.Invoke();
             }
             else ChangePlayerOrbit();
         }
@@ -88,6 +90,8 @@ public class Player : MonoBehaviour
     private void ChangePlayerOrbit()
     {
         SetNewRadiusIndex();
+
+        OnPlayerChangeOrbit?.Invoke();
     }
 
     private void SetNewRadiusIndex()
