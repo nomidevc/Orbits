@@ -97,7 +97,7 @@ GameObject:
   - component: {fileID: 7917326738980030377}
   m_Layer: 0
   m_Name: Obstacle
-  m_TagString: Untagged
+  m_TagString: Obstacle
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -166,7 +166,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _rotateSpeed: 1
-  _rotateTransform: {fileID: 8596617556337648415}
+  _rotateTransformPoint: {fileID: 0}
 --- !u!1 &2531071752330415838
 GameObject:
   m_ObjectHideFlags: 0

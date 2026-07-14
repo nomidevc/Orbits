@@ -5858,6 +5858,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _currentScoreText: {fileID: 276446772}
   _scorePointObj: {fileID: 1474003166182884167, guid: c27ce2642722a504391afca4d976ced7, type: 3}
+  _explosionPrefab: {fileID: 3666252081095158827, guid: 2564502570f73144a9851677a4d3c7b9, type: 3}
+  _scoreEarnParticlePrefab: {fileID: 7268296818942389782, guid: 7abd4cbe7302ca44f9db9b99c083b839, type: 3}
 --- !u!4 &928910759
 Transform:
   m_ObjectHideFlags: 0

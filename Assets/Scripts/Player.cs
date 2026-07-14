@@ -1,9 +1,13 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
 public class Player : MonoBehaviour
 {
+    public static event Action OnPlayerColliWithScorePoint;
+    public static event Action<Vector3> OnPlayerColliWithObstacle;
+
     [SerializeField] private List<float> _playerRotationRadius;
     [SerializeField] private Transform _playerRotationPoint;
     [SerializeField] private float _playerRotationSpeed;
@@ -32,6 +36,19 @@ public class Player : MonoBehaviour
                 m_currentPlayerRadiusIndex = 0;
             }
             else ChangePlayerOrbit();
+        }
+    }
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.gameObject.tag == "Score")
+        {
+            OnPlayerColliWithScorePoint?.Invoke();
+        }
+        else if(collision.gameObject.tag == "Obstacle")
+        {
+            OnPlayerColliWithObstacle?.Invoke(transform.position);
+            Destroy(gameObject);
         }
     }
 

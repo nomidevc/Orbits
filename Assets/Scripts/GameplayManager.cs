@@ -8,7 +8,10 @@ public class GameplayManager : MonoBehaviour
     [SerializeField] private TextMeshProUGUI _currentScoreText;
     [SerializeField] private GameObject _scorePointObj;
 
+    [SerializeField] private GameObject _explosionPrefab, _scoreEarnParticlePrefab;
+
     private int m_currentScore;
+    private GameObject m_currentSpawnedScorePoint;
 
     private void Awake()
     {
@@ -19,9 +22,39 @@ public class GameplayManager : MonoBehaviour
         SpawnScorePoint();
     }
 
+    private void OnEnable()
+    {
+        Player.OnPlayerColliWithObstacle += Player_OnPlayerColliWithObstacle;
+        Player.OnPlayerColliWithScorePoint += Player_OnPlayerColliWithScorePoint;
+    }
+
+    private void OnDisable()
+    {
+        Player.OnPlayerColliWithObstacle -= Player_OnPlayerColliWithObstacle;
+        Player.OnPlayerColliWithScorePoint -= Player_OnPlayerColliWithScorePoint;
+    }
+
+    private void Player_OnPlayerColliWithScorePoint()
+    {
+        UpdateScorePoint();
+
+        if (m_currentSpawnedScorePoint != null)
+        {
+            Destroy(m_currentSpawnedScorePoint);
+        }
+        Instantiate(_scoreEarnParticlePrefab, m_currentSpawnedScorePoint.transform.position , Quaternion.identity);
+        SpawnScorePoint();
+    }
+
+    private void Player_OnPlayerColliWithObstacle(Vector3 currentPlayerPos)
+    {
+        Instantiate(_explosionPrefab, currentPlayerPos, Quaternion.identity);
+        GameEnded();
+    }
+
     private void SpawnScorePoint()
     {
-        Instantiate(_scorePointObj);
+        m_currentSpawnedScorePoint = Instantiate(_scorePointObj);
     }
 
     private void UpdateScorePoint()
@@ -41,6 +74,4 @@ public class GameplayManager : MonoBehaviour
         GameManager.Instance.LastestScore = m_currentScore;
         StartCoroutine(GameOver());
     }
-
-
 }
